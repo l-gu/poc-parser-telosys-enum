@@ -1,0 +1,8 @@
+// 2 enums in the same file => invalid
+Color {
+    RED BLUE
+}
+
+Direction {
+    NORTH SOUTH
+}

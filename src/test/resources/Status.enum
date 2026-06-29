@@ -1,0 +1,8 @@
+// Order status enumeration
+Status {
+    PENDING     // waiting
+    CONFIRMED   // confirmed by seller
+    SHIPPED     // on the way
+    DELIVERED   // received by customer
+    CANCELLED   // order cancelled
+}

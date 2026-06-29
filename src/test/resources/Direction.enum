@@ -1,0 +1,5 @@
+
+  Direction  // comment
+  { 
+    NORTH SOUTH EAST WEST
+}
